@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial-JavaScript</title>
+</head>
+<body>
+    <h1 id="title">Menambah dan Menghapus Elemen DOM</h1>
+    <ul id="list">
+        <li>list-1</li>
+        <li>list-2</li>
+        <li id="list3">list-3</li>
+        <li>list-4</li>
+        <li>list-5</li>
+    </ul>
+    <script>
+        const newDiv = document.createElement("div")
+        newDiv.textContent = "ini dari js brayy"
+        document.body.appendChild(newDiv)
+        const title = document.getElementById("title")
+        document.body.insertBefore(newDiv, title)
+
+        const newli = document.createElement("li")        
+        // const newli2 = document.createElement("li")        
+        newli.textContent = "GUA DARI LIST YANG BARU DITAMBAHIN / TERAKHIR"
+        // newli2.textContent = "GUA DARI LIST YANG DI ATAS LIST 3"
+        const parents = document.getElementById("list")
+        // const item3 = document.getElementById("list3")
+        parents.appendChild(newli)
+        // parents.insertBefore(newli2, item3)
+
+        // document.body.removeChild(title)
+        // parents.removeChild(newli)
+
+        // title.remove()
+        // document.body.remove()
+</script>
+</body>
+</html>

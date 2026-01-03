@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Java Script</title>
+</head>
+<body>
+    <h1>HomeWork modul 22-26</h1>
+    <input id="inputText" type="text" placeholder="Masukan Teks list">
+    <button id="addButton">Add LIST</button>
+
+    <ul id="list">
+       
+    </ul>
+    <script>
+        const tombol = document.getElementById("addButton").addEventListener("click", () => {
+            const inputT = document.getElementById("inputText").value;
+
+            // Pernyataan ketika inputan Kosong tidak dapat memberikan nilai
+            if (inputT === "") return;
+
+            // Membuat Elemen li baru
+            const newli = document.createElement("li");
+            newli.textContent = inputT;
+
+            // Membuat Tombol hapus
+            const deleteB = document.createElement("button");
+            deleteB.textContent = "Hapus"
+            deleteB.addEventListener("click", () => {
+                newli.remove();
+            })
+
+            // Menambbahkan tombol hapus ke li
+            newli.appendChild(deleteB);
+
+            // Menambahkan li ke ul
+            document.getElementById("list").appendChild(newli);
+
+            // Mengkosongkan input Field
+            // document.getElementById("inputText").value = ""
+        })
+    </script>
+
+</body>
+</html>

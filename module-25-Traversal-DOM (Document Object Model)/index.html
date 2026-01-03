@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial-JavaScript</title>
+</head>
+<body>
+    <h1>Traversal DOM</h1>
+    <ul id="list">
+        <li id="i1">list-1</li>
+        <li id="i2">list-2</li>
+        <li id="i3">list-3</li>
+    </ul>
+    <script>
+        const item1 = document.getElementById("i1")
+        const item2 = document.getElementById("i2")
+        // console.log(item1.parentNode)
+        // console.log(item1.parentElement)
+        const list = document.getElementById("list")
+        // console.log(list.childNodes);
+        // console.log(list.children);
+        // console.log(list.firstElementChild)
+        // console.log(list.lastElementChild)
+        console.log(item1.nextElementSibling);
+        console.log(item2.previousElementSibling);
+        console.log(item2.nextElementSibling);
+    </script>
+</body>
+</html>

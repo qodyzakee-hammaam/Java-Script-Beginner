@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial-JavaScript</title>
+</head>
+<body>
+    <div id="contain">
+        <h1>Manipulasi Elemen</h1>
+        <p>PPPPPPPPPPPPPP</p>
+    </div>
+    <p id="paraf">Ini Paragraf</p>
+    <ul>
+        <li>list 1</li>
+        <li>list 2</li>
+        <li>list 3</li>
+    </ul>
+    <script>
+        // mengubah konten
+        const paraf = document.getElementById('paraf')
+        // console.log(paraf);
+        paraf.textContent = 'ini paraf baru';
+        paraf.innerHTML = 'ini paraf dengan innerHTML'
+        const contain = document.getElementById('contain')
+        
+    </script>
+</body>
+</html>
